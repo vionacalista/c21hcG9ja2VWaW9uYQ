@@ -12,38 +12,38 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Viona =====
-[1]Viona       |08:35:19 | 21-12-2026| login OK @vionaacalista | score=4820 rank=846
-[1]Viona       |08:35:19 | 21-12-2026| serverTime=2026-12-21T08:35:18.000Z local=2026-12-21T08:35:19.128Z
+[1]Viona       |08:37:18 | 22-12-2026| login OK @vionaacalista | score=4860 rank=833
+[1]Viona       |08:37:18 | 22-12-2026| serverTime=2026-12-22T08:37:18.000Z local=2026-12-22T08:37:18.567Z
 --> [1]Viona menjalankan: Claim Daily
-[1]Viona       |08:35:20 | 21-12-2026| daily: OK +10 poin score=4830
+[1]Viona       |08:37:20 | 22-12-2026| daily: OK +10 poin score=4870
 --> [1]Viona menjalankan: Auto All Tasks (3 pending)
-[1]Viona       |08:35:21 | 21-12-2026| [1/3] d2d7bf08 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d2d7bf08-3261-4145-b72b-0600ab778511","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213492683397629 | proof=https://x.com/vionaacalista/status/2134930367935794899
-[1]Viona       |08:35:21 | 21-12-2026| delay 10s...
-[1]Viona       |08:35:33 | 21-12-2026| [2/3] 97b8e7fc (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d2d7bf08-3261-4145-b72b-0600ab778511","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213492683397629
-[1]Viona       |08:35:33 | 21-12-2026| delay 10s...
-[1]Viona       |08:35:45 | 21-12-2026| [3/3] 6369a504 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d2d7bf08-3261-4145-b72b-0600ab778511","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213492683397629 | proof=https://x.com/vionaacalista/status/2134930274770172369
-[1]Viona       |08:35:45 | 21-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Viona       |08:35:46 | 21-12-2026| [1/1] d2d7bf08 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"d2d7bf08-3261-4145-b72b-0600ab778511","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2134926833976295 | proof=https://x.com/vionaacalista/status/2134930286624060451
+[1]Viona       |08:37:21 | 22-12-2026| [1/3] e5d70706 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213521601612083 | proof=https://x.com/vionaacalista/status/2135293037404446936
+[1]Viona       |08:37:21 | 22-12-2026| delay 10s...
+[1]Viona       |08:37:32 | 22-12-2026| [2/3] 157f6c52 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213521601612083 | proof=https://x.com/vionaacalista/status/2135293303304938356
+[1]Viona       |08:37:32 | 22-12-2026| delay 10s...
+[1]Viona       |08:37:44 | 22-12-2026| [3/3] f3996e0e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213521601612083 | proof=https://x.com/vionaacalista/status/2135293271547198392
+[1]Viona       |08:37:44 | 22-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Viona       |08:37:45 | 22-12-2026| [1/1] e5d70706 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2135216016120836 | proof=https://x.com/vionaacalista/status/2135293404864014961
 --> [1]Viona menjalankan: Watch Anime
-[1]Viona       |08:35:46 | 21-12-2026| watch: semua video sudah completed
+[1]Viona       |08:37:46 | 22-12-2026| watch: semua video sudah completed
 --> [1]Viona menjalankan: Read Article
-[1]Viona       |08:35:48 | 21-12-2026| news: 38/38 artikel selesai dibaca
-[1]Viona       |08:35:49 | 21-12-2026| mint eligibility: {"userId":"1679964780831076352","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vionaacalista","status":"unsubmitted","revision":"","submittedAt":null,"reviewed
-[1]Viona       |08:35:49 | 21-12-2026| news: semua artikel sudah dibaca
+[1]Viona       |08:37:47 | 22-12-2026| news: 38/38 artikel selesai dibaca
+[1]Viona       |08:37:48 | 22-12-2026| mint eligibility: {"userId":"1679964780831076352","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vionaacalista","status":"unsubmitted","revision":"","submittedAt":null,"reviewed
+[1]Viona       |08:37:48 | 22-12-2026| news: semua artikel sudah dibaca
 --> [1]Viona menjalankan: Quiz Anime
 --> [1]Viona menjalankan: Music Missions (realtime, bisa lama!)
-[1]Viona       |08:35:50 | 21-12-2026| music: kedua misi sudah tercapai, stop
-[1]Viona       |08:35:50 | 21-12-2026| mission music-listens-10: sudah diklaim
-[1]Viona       |08:35:50 | 21-12-2026| mission music-minutes-30: sudah diklaim
-[1]Viona       |08:35:50 | 21-12-2026| mission anime-completed-3: sudah diklaim
+[1]Viona       |08:37:50 | 22-12-2026| music: kedua misi sudah tercapai, stop
+[1]Viona       |08:37:51 | 22-12-2026| mission music-listens-10: sudah diklaim
+[1]Viona       |08:37:51 | 22-12-2026| mission music-minutes-30: sudah diklaim
+[1]Viona       |08:37:51 | 22-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Viona menjalankan: Claim Missions
-[1]Viona       |08:35:51 | 21-12-2026| mission music-listens-10: sudah diklaim
-[1]Viona       |08:35:51 | 21-12-2026| mission music-minutes-30: sudah diklaim
-[1]Viona       |08:35:51 | 21-12-2026| mission anime-completed-3: sudah diklaim
+[1]Viona       |08:37:52 | 22-12-2026| mission music-listens-10: sudah diklaim
+[1]Viona       |08:37:52 | 22-12-2026| mission music-minutes-30: sudah diklaim
+[1]Viona       |08:37:52 | 22-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Viona menjalankan: Check Eligibility
 
 --- eligibility [1]Viona ---
-  @vionaacalista | score=4820 rank=846
+  @vionaacalista | score=4860 rank=833
   tasks    [########------------] 2/5
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -55,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Viona menjalankan: Read Manga
-[1]Viona       |08:35:53 | 21-12-2026| manga: 0/13 chapter belum completed
+[1]Viona       |08:37:55 | 22-12-2026| manga: 0/13 chapter belum completed
 --> [1]Viona menjalankan: Get Gift
-[1]Viona       |08:35:55 | 21-12-2026| gift: 3/12 belum diterima
-[1]Viona       |08:35:56 | 21-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Viona       |08:35:58 | 21-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Viona       |08:36:01 | 21-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Viona       |08:37:57 | 22-12-2026| gift: 3/12 belum diterima
+[1]Viona       |08:37:57 | 22-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Viona       |08:38:00 | 22-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Viona       |08:38:04 | 22-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Viona menjalankan: Setup Profile
-[1]Viona       |08:36:03 | 21-12-2026| profile: bio="https://x.com/vionaacalista" fav=oshi rewardAt=1791684689
-[1]Viona       |08:36:03 | 21-12-2026| profile: bonus sudah diklaim, skip
+[1]Viona       |08:38:06 | 22-12-2026| profile: bio="https://x.com/vionaacalista" fav=oshi rewardAt=1791684689
+[1]Viona       |08:38:06 | 22-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Viona menjalankan: Bind Wallet
-[1]Viona       |08:36:04 | 21-12-2026| wallet: sudah terikat DmHna92a2q... (solana)
+[1]Viona       |08:38:07 | 22-12-2026| wallet: sudah terikat DmHna92a2q... (solana)
 
 == RINGKASAN ==
 - Viona: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
